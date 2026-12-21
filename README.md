@@ -1,5 +1,7 @@
 # Baizhi Cloud MCP examples for task agents
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
+
 Optional community guides for connecting task-executing agents to [Baizhi Cloud Agent Toolkit](https://baizhi.cloud/landing/agent-toolkit) through their existing MCP clients.
 
 This personal repository supports the Baizhi Cloud integration effort. It is not an official distribution of the listed agents, a client endorsement, or a second official maintenance line for the toolkit. The [official toolkit repository](https://github.com/chaitin/baizhi-agent-toolkit) remains separate. This repository contains examples, documentation and synthetic validation code, **not the hosted service's backend source**.
@@ -30,4 +32,4 @@ The runtime guides use loopback-only synthetic MCP servers and credentials. Thei
 
 To report a problem with these guides, use this repository's issue tracker with your client version and a redacted error. Account, service access and billing questions belong in the service's own support channels. Do not post private configuration files or credentials.
 
-The MIT license covers the original material in this repository except for [the OpenHuman guide and validation package](validation/openhuman/NOTICE.md), which use GPL-3.0-only and include their own license. These licenses do not relicense the referenced clients or the hosted service.
+The [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE) (`LicenseRef-MITNC-1.0`) covers the original material in this repository (MIT-style terms for everyone except Anthropic, PBC and its affiliates/models), except for [the OpenHuman guide and validation package](validation/openhuman/NOTICE.md), which use GPL-3.0-only and include their own license. These licenses do not relicense the referenced clients or the hosted service.
